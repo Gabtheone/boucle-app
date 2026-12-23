@@ -1,0 +1,19 @@
+# Crée la version publique à partir de l'APK déposé dans la branche « depot », puis efface cette branche.
+name: Publier une version
+on:
+  push:
+    branches: [depot]
+permissions:
+  contents: write
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum -c boucle.apk.sha256
+          V=$(cat version.txt)
+          gh release create "v$V" boucle.apk boucle.apk.sha256 --target main --title "Boucle $V" --notes-file notes.md --latest
+          git push origin --delete depot

@@ -1,0 +1,26 @@
+name: Signaler un problème
+description: Quelque chose ne marche pas comme prévu
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Merci de prendre le temps. Ce message est public : n'y mettez ni adresse ni information personnelle."
+  - type: textarea
+    id: quoi
+    attributes:
+      label: "Que s'est-il passé ?"
+      description: "Ce que vous faisiez et ce que vous attendiez. Une capture d'écran aide beaucoup."
+    validations:
+      required: true
+  - type: input
+    id: telephone
+    attributes:
+      label: Votre téléphone
+      placeholder: "Pixel 8, Android 16"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de Boucle
+      placeholder: "33"

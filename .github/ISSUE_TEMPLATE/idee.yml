@@ -1,0 +1,8 @@
+name: Proposer une idée
+description: Ce qui vous manque, ou ce qui serait mieux autrement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idee
+    attributes: { label: Votre idée, description: "Dans quelle situation cela vous servirait-il ?" }
+    validations: { required: true }
