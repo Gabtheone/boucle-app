@@ -18,6 +18,8 @@ Boucle vous trouve une sortie, vous guide d'arrêt en arrêt et vous ramène au 
 
 </div>
 
+> **Nouveau, version 41.** Boucles à plusieurs en direct, compte pour retrouver ses boucles, 33 langues, métro et tram dans 20 grandes villes. [Voir tout ce qui change](NOUVEAUTES.md)
+
 ## Pourquoi Boucle
 
 On a deux heures devant soi, une voiture, et aucune idée d'où aller. On ouvre une carte, on épingle trois endroits, on se rend compte qu'ils sont à l'opposé les uns des autres, et l'après-midi est passé.
@@ -32,7 +34,10 @@ Boucle part de l'autre bout. Donnez-lui votre temps, elle s'occupe du trajet : d
 - **La pause au bon moment.** Café, repas, toilettes ou essence sur votre route, ouverts quand vous y passerez.
 - **La météo de chaque arrêt.** Soleil, vent et houle à l'heure où vous y serez, pas une moyenne pour la région.
 - **Un guide audio.** À Fuerteventura, île où l'app est née, chaque arrêt a son histoire racontée.
-- **Un historique.** Vos boucles restent sur le téléphone, avec le temps vraiment passé à chaque arrêt. Un bouton suffit pour en refaire une.
+- **Des boucles à plusieurs.** Envoyez un lien : chacun ajoute ses arrêts et ses notes, et tout le monde voit les changements en direct. C'est vous qui décidez qui peut modifier.
+- **Vos boucles vous suivent.** Avec votre compte, vous retrouvez votre historique et vos brouillons sur un autre téléphone.
+- **Dans votre langue.** 33 langues au choix, et les sites officiels peuvent s'ouvrir traduits.
+- **Le métro sans stress.** Dans 20 grandes villes, l'app calcule le trajet en métro ou en tram. Un guide montre quel billet prendre et où appuyer, sur la photo d'une vraie borne quand nous en avons une.
 - **Des widgets.** Votre boucle sur l'écran d'accueil, et une version pour l'écran verrouillé.
 - **À l'aise sur grand écran.** L'affichage s'adapte aux téléphones pliables et aux tablettes.
 
@@ -49,18 +54,23 @@ Boucle part de l'autre bout. Donnez-lui votre temps, elle s'occupe du trajet : d
 <td width="33%" align="center" valign="top"><img src="docs/5-copilote.webp" alt="Demander : Un café tout près, ouvert à votre passage"><br><b>Demander</b><br><sub>Un café tout près, ouvert à votre passage</sub></td>
 <td width="33%" align="center" valign="top"><img src="docs/6-options.webp" alt="Essayer : Tout est offert pendant la bêta"><br><b>Essayer</b><br><sub>Tout est offert pendant la bêta</sub></td>
 </tr>
+<tr>
+<td width="33%" align="center" valign="top"><img src="docs/8-amis.webp" alt="Partager : une boucle préparée à deux"><br><b>Partager</b><br><sub>Préparez la boucle à plusieurs, en direct</sub></td>
+<td width="33%" align="center" valign="top"><img src="docs/7-langue.webp" alt="Traduire : le choix de la langue"><br><b>Traduire</b><br><sub>Toute l'app dans votre langue</sub></td>
+<td width="33%"></td>
+</tr>
 </table>
 
-<sub>Écrans pris dans l'app le 23 décembre 2026, sur un téléphone Android 16 simulé, au départ de Corralejo.</sub>
+<sub>Écrans pris dans l'app le 23 décembre 2026, sur un téléphone Android 16 simulé, au départ de Corralejo. Les deux derniers viennent de la version 41, dans un navigateur.</sub>
 
 ## Installer
 
 L'app n'est pas encore sur le Play Store. Il faut donc autoriser Android à l'installer, une seule fois.
 
-1. Sur votre téléphone, touchez **[Télécharger l'APK](https://github.com/Gabtheone/boucle-app/releases/latest/download/boucle.apk)** (10 Mo).
+1. Sur votre téléphone, touchez **[Télécharger l'APK](https://github.com/Gabtheone/boucle-app/releases/latest/download/boucle.apk)** (42 Mo).
 2. Ouvrez le fichier. Android demande d'autoriser votre navigateur à installer des applications : acceptez, puis revenez en arrière.
 3. Touchez **Installer**. Si Play Protect propose une analyse, laissez-le faire.
-4. Au premier lancement, autorisez la position. Sans elle, pas de guidage.
+4. Au premier lancement, choisissez votre langue, créez votre compte avec une adresse e-mail, puis autorisez la position. Sans elle, pas de guidage.
 
 Pour mettre à jour, téléchargez la nouvelle version et installez-la par-dessus. Vos boucles sont conservées.
 
@@ -83,9 +93,9 @@ L'app fonctionne, mais elle est jeune. Voici ce qu'il faut savoir avant de l'ess
 
 | | |
 |---|---|
-| ✅ **Prêt** | Idées de sorties, guidage, pauses, météo, historique |
-| 🧪 **À éprouver** | La voix, le micro et les widgets, qui changent d'une marque de téléphone à l'autre |
-| 🔜 **En préparation** | Compte Google pour retrouver ses boucles partout, avis des voyageurs, temps conseillé d'après les visites réelles, boucles entre amis |
+| ✅ **Prêt** | Idées de sorties, guidage, pauses, météo, historique, compte par e-mail |
+| 🧪 **À éprouver** | Les boucles entre amis, la traduction, les guides de billets hors de Paris, et la voix, le micro et les widgets, qui changent d'une marque de téléphone à l'autre |
+| 🔜 **En préparation** | Connexion avec Google, mot de passe oublié par e-mail, position des amis pendant la boucle |
 
 Les options « Mains libres » et « Widgets » deviendront payantes un jour. Pendant la bêta, elles s'activent gratuitement, sans carte bancaire.
 
@@ -123,7 +133,7 @@ Le guidage est fait pour ça. Pour tout le reste, confiez le téléphone à un p
 
 ## Vie privée
 
-Pas de publicité, pas de revente de données, et aucun compte à créer pour l'instant. Vos boucles restent sur votre téléphone. La position est envoyée aux services de carte, d'itinéraire et de météo, le temps de répondre. Le détail est dans [CONFIDENTIALITE.md](CONFIDENTIALITE.md).
+Pas de publicité, pas de revente de données. Votre compte garde votre prénom, votre adresse e-mail et vos boucles, sur un serveur à Paris. Vous pouvez tout effacer depuis l'app, à tout moment. La position est envoyée aux services de carte, d'itinéraire et de météo, le temps de répondre. Le détail est dans [CONFIDENTIALITE.md](CONFIDENTIALITE.md).
 
 ## Donner son avis
 
@@ -137,7 +147,7 @@ Pour être prévenu des nouvelles versions : **Watch**, puis **Custom**, puis **
 
 ## Merci à
 
-[OpenStreetMap](https://www.openstreetmap.org/copyright) et ses contributeurs, [OpenFreeMap](https://openfreemap.org), [MapLibre](https://maplibre.org), [OSRM](https://project-osrm.org), [Open-Meteo](https://open-meteo.com), MET Norway, Wikimedia Commons, Piper pour la voix, et les instituts qui ouvrent leurs photos aériennes : PNOA (scne.es), IGN, swisstopo, PDOK, basemap.at, USGS et GSI. Vue d'ensemble : [Sentinel-2 cloudless 2016](https://s2maps.eu) par EOX, CC BY 4.0. Toutes les sources sont listées dans l'app, dans Plus.
+[OpenStreetMap](https://www.openstreetmap.org/copyright) et ses contributeurs, [OpenFreeMap](https://openfreemap.org), [MapLibre](https://maplibre.org), [OSRM](https://project-osrm.org), [Open-Meteo](https://open-meteo.com), MET Norway, Wikimedia Commons, Supertonic pour la voix, et les instituts qui ouvrent leurs photos aériennes : PNOA (scne.es), IGN, swisstopo, PDOK, basemap.at, USGS et GSI. Vue d'ensemble : [Sentinel-2 cloudless 2016](https://s2maps.eu) par EOX, CC BY 4.0. Toutes les sources sont listées dans l'app, dans Plus.
 
 <details>
 <summary>Photos visibles sur les écrans de cette page</summary>
