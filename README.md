@@ -18,7 +18,7 @@ Boucle vous trouve une sortie, vous guide d'arrêt en arrêt et vous ramène au 
 
 </div>
 
-> **Nouveau, version 41.** Boucles à plusieurs en direct, compte pour retrouver ses boucles, 33 langues, métro et tram dans 20 grandes villes. [Voir tout ce qui change](NOUVEAUTES.md)
+> **Nouveau, version 42.** Avis et recommandations entre voyageurs, points, mode social pour les 18 ans et plus, connexion avec Google. [Voir tout ce qui change](NOUVEAUTES.md)
 
 ## Pourquoi Boucle
 
@@ -36,6 +36,7 @@ Boucle part de l'autre bout. Donnez-lui votre temps, elle s'occupe du trajet : d
 - **Un guide audio.** À Fuerteventura, île où l'app est née, chaque arrêt a son histoire racontée.
 - **Des boucles à plusieurs.** Envoyez un lien : chacun ajoute ses arrêts et ses notes, et tout le monde voit les changements en direct. C'est vous qui décidez qui peut modifier.
 - **Vos boucles vous suivent.** Avec votre compte, vous retrouvez votre historique et vos brouillons sur un autre téléphone.
+- **Les conseils des autres.** Des avis laissés par des gens passés sur place, et leurs lieux préférés autour de vous.
 - **Dans votre langue.** 33 langues au choix, et les sites officiels peuvent s'ouvrir traduits.
 - **Le métro sans stress.** Dans 20 grandes villes, l'app calcule le trajet en métro ou en tram. Un guide montre quel billet prendre et où appuyer, sur la photo d'une vraie borne quand nous en avons une.
 - **Des widgets.** Votre boucle sur l'écran d'accueil, et une version pour l'écran verrouillé.
@@ -94,8 +95,8 @@ L'app fonctionne, mais elle est jeune. Voici ce qu'il faut savoir avant de l'ess
 | | |
 |---|---|
 | ✅ **Prêt** | Idées de sorties, guidage, pauses, météo, historique, compte par e-mail |
-| 🧪 **À éprouver** | Les boucles entre amis, la traduction, les guides de billets hors de Paris, et la voix, le micro et les widgets, qui changent d'une marque de téléphone à l'autre |
-| 🔜 **En préparation** | Connexion avec Google, mot de passe oublié par e-mail, position des amis pendant la boucle |
+| 🧪 **À éprouver** | La connexion avec Google, les avis, le mode social, les boucles entre amis, la traduction, les guides de billets hors de Paris, et la voix, le micro et les widgets, qui changent d'une marque de téléphone à l'autre |
+| 🔜 **En préparation** | Mot de passe oublié par e-mail, position des amis pendant la boucle |
 
 Les options « Mains libres » et « Widgets » deviendront payantes un jour. Pendant la bêta, elles s'activent gratuitement, sans carte bancaire.
 

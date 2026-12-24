@@ -1,5 +1,22 @@
 # Nouveautés
 
+## Version 42, 24 décembre 2026
+
+Elle s'installe par-dessus la 41 : vos boucles et votre compte restent.
+
+**Entre voyageurs**
+- Notez les lieux où vous êtes passé, laissez un conseil, dites si vous le recommandez
+- « Recommandés autour de moi » : les lieux préférés des autres utilisateurs, dès que des avis existent près de vous
+- Les avis utiles rapportent des points. Pendant la bêta, toutes les options sont offertes : vos points sont gardés pour la suite
+
+**Mode social, pour les 18 ans et plus**
+- Coupé au départ. Si vous l'activez, vous voyez les voyageurs proches qui l'ont activé aussi, et vous pouvez leur proposer un bout de route
+- Votre position est arrondie à un kilomètre environ, et effacée quand vous arrêtez
+- Vous pouvez bloquer ou signaler quelqu'un. L'âge est déclaré, pas vérifié : retrouvez-vous dans un lieu public
+
+**Connexion avec Google**
+- Le bouton « Continuer avec Google » est ouvert. Il est tout nouveau : s'il bloque, l'inscription par e-mail marche toujours
+
 ## Version 41, 23 décembre 2026
 
 Grosse mise à jour. Elle s'installe par-dessus la 33 : vos boucles restent.
